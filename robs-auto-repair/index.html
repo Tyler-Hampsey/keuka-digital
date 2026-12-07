@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rob&#x27;s Auto Repair · Waterloo, NY (concept preview)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/700.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--bf);background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.concept{background:#f4f2ed;color:#333;font:13px/1.45 system-ui,sans-serif;text-align:center;padding:8px 16px}
+.concept b{color:#000}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0}
+.logo{font-family:var(--hf);font-size:24px;line-height:1.1;text-decoration:none}
+.logo span{color:var(--accent)}
+.hbtn{background:var(--accent);color:var(--btn-ink,#fff);text-decoration:none;font-weight:700;padding:10px 18px;border-radius:var(--r,6px);white-space:nowrap;font-size:15px}
+.tag{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-family:var(--hf);font-weight:400;font-size:clamp(40px,6.2vw,74px);line-height:1.02;margin:14px 0 18px;letter-spacing:var(--hls,0)}
+h1 em{font-style:var(--em-style,normal);color:var(--accent)}
+.lede{font-size:18px;max-width:520px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:var(--r,6px);font-size:16px;text-align:center}
+.btn.primary{background:var(--accent);color:var(--btn-ink,#fff)}
+.btn.ghost{border:2px solid currentColor}
+.proof{display:flex;align-items:center;gap:12px;margin-top:30px;color:var(--muted);font-size:15px}
+.proof .stars{color:var(--star,var(--accent));letter-spacing:2px;font-size:18px}
+.proof strong{color:var(--ink);font-size:19px}
+section{padding:72px 0}
+h2{font-family:var(--hf);font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.1;margin-bottom:10px}
+.sechead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.note{color:var(--muted);font-size:15px}
+.grid2{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.svc-grid .cell{background:var(--soft);padding:26px;border-radius:var(--r,6px);border:1px solid var(--line,transparent)}
+.svc-grid .n{font-family:var(--hf);color:var(--accent);font-size:15px}
+.svc-grid h3,.svc-list h3,.svc-menu h3,.svc-tiles h3{font-family:var(--hf);font-weight:400;font-size:22px;line-height:1.2;margin:6px 0}
+.svc-grid p,.svc-list p,.svc-menu p,.svc-tiles p{color:var(--muted);font-size:15px}
+.svc-menu{list-style:none;columns:2;column-gap:56px}
+.svc-menu li{break-inside:avoid;padding:14px 0}
+.svc-menu .row{display:flex;align-items:baseline;gap:10px}
+.svc-menu .dots{flex:1;border-bottom:2px dotted var(--accent);opacity:.6;transform:translateY(-5px)}
+.svc-list{list-style:none;border-top:2px solid var(--ink)}
+.svc-list li{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line,rgba(0,0,0,.15));align-items:baseline}
+.svc-list h3{margin:0}
+.svc-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.svc-tiles .tile{padding:28px 22px;border-radius:18px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end}
+/* photos */
+.shots{margin-top:36px;display:grid;gap:10px}
+.shots img{width:100%;height:100%;object-fit:cover;border-radius:var(--r,6px)}
+.shots.strip{grid-template-columns:1.3fr 1fr 1fr}
+.shots.strip img{height:280px}
+.shots.mosaic img{min-height:0}
+.shots.mosaic{grid-template-columns:1.4fr 1fr;grid-template-rows:200px 200px}
+.shots.mosaic img:first-child{grid-row:1/3}
+/* story */
+.story{background:var(--dark);color:var(--on-dark);text-align:center}
+.story h2{color:var(--on-dark)}
+.story p{font-size:19px;opacity:.85;margin-top:8px}
+/* visit */
+.visit table{width:100%;border-collapse:collapse;font-size:17px;margin-top:10px}
+.visit td{padding:11px 0;border-bottom:1px solid var(--line,rgba(0,0,0,.15))}
+.visit td:last-child{text-align:right}
+.visit tr.closed td{color:var(--muted)}
+.visit .grid2{align-items:start}
+.addr{font-size:19px;margin:10px 0 6px}
+.big{display:block;font-family:var(--hf);font-size:34px;color:var(--accent);text-decoration:none;margin:12px 0}
+.find .btn{margin:6px 0 10px}
+.maplink{color:var(--muted);font-size:15px}
+.callhours{color:var(--muted);margin-top:10px;max-width:380px}
+footer{padding:28px 0 96px;font-size:14px;color:var(--muted);border-top:1px solid var(--line,rgba(0,0,0,.12))}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:10}
+.sticky .btn{display:block;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+/* hero: split */
+.hero.split{padding:40px 0 80px}
+.hero.split .frame img{width:100%;height:520px;object-fit:cover;border-radius:var(--r,6px)}
+/* hero: overlay */
+.hero.overlay{background:linear-gradient(90deg,var(--ov1) 0%,var(--ov2) 55%,var(--ov3) 100%),var(--hero) center/cover;color:var(--hero-ink);padding:110px 0 120px}
+.hero.overlay .lede,.hero.overlay .proof{color:var(--hero-muted)}
+.hero.overlay .proof strong{color:var(--hero-ink)}
+/* hero: poster */
+.hero.poster{background:linear-gradient(180deg,var(--ov1),var(--ov2)),var(--hero) center/cover;color:var(--hero-ink);text-align:center;padding:120px 0 120px}
+.hero.poster .copy{max-width:820px;margin:0 auto}
+.hero.poster .lede{margin:0 auto;color:var(--hero-muted)}
+.hero.poster .cta,.hero.poster .proof{justify-content:center}
+.hero.poster .proof{color:var(--hero-muted)}
+.hero.poster .proof strong{color:var(--hero-ink)}
+.hero.poster h1{font-size:clamp(46px,8vw,104px)}
+/* hero: card */
+.hero.card{padding:0 0 64px}
+.hero.card .photo{height:460px;background:var(--hero) center/cover}
+.hero.card .copy{background:var(--card-bg,var(--soft));color:var(--card-ink,var(--ink));max-width:680px;margin-top:-170px;position:relative;padding:40px 44px;border-radius:var(--r,6px);box-shadow:0 20px 50px rgba(0,0,0,.18)}
+/* hero: polaroid */
+.hero.polaroid{padding:40px 0 80px}
+.pol{background:#fff;padding:14px 14px 0;box-shadow:0 18px 40px rgba(0,0,0,.18);transform:rotate(2.5deg);max-width:470px;justify-self:center}
+.pol img{width:100%;height:440px;object-fit:cover}
+.pol .cap{display:block;text-align:center;font-family:var(--hf);color:#333;padding:14px 0 16px;font-size:20px}
+@media (max-width:820px){
+ .grid2{grid-template-columns:1fr;gap:32px}
+ .hero.split .frame img{height:320px}
+ .svc-menu{columns:1}
+ .svc-list li{grid-template-columns:1fr;gap:4px}
+ .svc-tiles{grid-template-columns:1fr 1fr}
+ .shots.strip{grid-template-columns:1fr 1fr;height:auto}
+ .shots.strip img{height:180px}
+ .shots.strip img:first-child{grid-column:1/-1;height:220px}
+ .shots.mosaic{grid-template-rows:160px 160px}
+ .hero.card .photo{height:300px}
+ .hero.card .copy{margin-top:-90px;padding:28px 24px}
+ .pol{transform:rotate(1.5deg)}
+ .pol img{height:320px}
+ .hero.overlay,.hero.poster{padding:72px 0 80px}
+ .hero.overlay{background:linear-gradient(180deg,var(--ov2),var(--ov1)),var(--hero) center/cover}
+ header.top .hbtn{display:none}
+ .sticky{display:block}
+ section{padding:56px 0}
+}
+.svc-tiles .tile h3{color:inherit}.svc-tiles .tile p{color:inherit;opacity:.85}
+.hero.card .copy .lede{color:var(--card-muted,var(--muted))}
+:root{--bg:#ffffff;--ink:#101418;--accent:#3a86ff;--soft:#eef2f7;--muted:#5a6370;--dark:#101418;--on-dark:#ffffff;--line:rgba(0,0,0,.12);--hf:'Big Shoulders Display', sans-serif;--bf:'DM Sans', sans-serif;--ov1:rgba(16,20,24,.93);--ov2:rgba(16,20,24,.7);--ov3:rgba(16,20,24,.2);--hero-ink:#fff;--hero-muted:rgba(255,255,255,.82);--hero:url('../img/robs_hero.webp')}
+h1{text-transform:uppercase;font-weight:800;font-size:clamp(50px,8vw,100px);line-height:.95}h2{text-transform:uppercase;font-weight:800}
+</style>
+</head>
+<body>
+<div class="concept"><b>Concept preview.</b> This is not the official website of Rob&#x27;s Auto Repair. It was built by Keuka Digital to show what your site could look like. Hours and contact details come from public listings; the services shown are examples, and the photos are stock images.</div>
+<div class="wrap"><header class="top"><a class="logo" href="#">Rob&#x27;s <span>Auto Repair</span></a><a class="hbtn" href="tel:+13152208061">(315) 220-8061</a></header></div>
+<section class="hero overlay"><div class="wrap"><div class="copy" style="max-width:620px"><span class="tag">Washington St · Waterloo</span><h1>Rob's<br><em>Auto Repair</em></h1><p class="lede">Family-owned and rated five stars. Honest, quality repairs in downtown Waterloo.</p><div class="cta"><a class="btn primary" href="tel:+13152208061">Call now</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=34+Washington+St+Waterloo+NY+13165">Get directions</a></div><div class="proof"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5.0</strong> from 11 Google reviews</span></div></div></div></section>
+<section class="services"><div class="wrap"><div class="sechead"><h2>What we do</h2><p class="note">Example services. Call to confirm what is offered.</p></div><div class="svc-tiles"><div class="tile" style="background:#3a86ff;color:#fff"><h3>Oil changes</h3><p>Quick and clean.</p></div><div class="tile" style="background:#101418;color:#fff"><h3>Brakes</h3><p>Pads, rotors, lines.</p></div><div class="tile" style="background:#ffbe0b;color:#101418"><h3>Tires</h3><p>Mounting and balancing.</p></div><div class="tile" style="background:#e7ecf3;color:#101418"><h3>General repair</h3><p>Whatever it needs.</p></div></div><div class="shots strip"><img src="../img/robs_a.webp" alt="" loading="lazy"><img src="../img/robs_b.webp" alt="" loading="lazy"><img src="../img/robs_c.webp" alt="" loading="lazy"></div></div></section>
+
+<section class="visit"><div class="wrap grid2"><div><h2>Hours</h2><table><tr class=""><td>Monday</td><td>7:30 AM – 5 PM</td></tr><tr class=""><td>Tuesday</td><td>7:30 AM – 5 PM</td></tr><tr class=""><td>Wednesday</td><td>7:30 AM – 5 PM</td></tr><tr class=""><td>Thursday</td><td>7:30 AM – 5 PM</td></tr><tr class=""><td>Friday</td><td>7:30 AM – 5 PM</td></tr><tr class="closed"><td>Saturday</td><td>Closed</td></tr><tr class="closed"><td>Sunday</td><td>Closed</td></tr></table></div><div class="find"><h2>Find us</h2><p class="addr">34 Washington St<br>Waterloo, NY 13165</p><a class="big" href="tel:+13152208061">(315) 220-8061</a><p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=34+Washington+St+Waterloo+NY+13165">Open in Google Maps →</a></p></div></div></section>
+<footer><div class="wrap">© Rob&#x27;s Auto Repair · Waterloo, NY · Concept site by Keuka Digital</div></footer>
+<div class="sticky"><a class="btn primary" href="tel:+13152208061">Call (315) 220-8061</a></div>
+</body>
+</html>
