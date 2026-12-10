@@ -41,7 +41,7 @@ section{padding:clamp(90px,11vw,150px) 0}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Keuka Digital","url":"https://keukadigital.com/","image":"https://keukadigital.com/img/hero.jpg","address":{"@type":"PostalAddress","addressLocality":"Penn Yan","addressRegion":"NY","addressCountry":"US"},"areaServed":"Finger Lakes, New York","priceRange":"$499+"}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader@5/400.css">
 <link rel="stylesheet" href="hero.css">
-<style>.plans{grid-template-columns:minmax(0,480px);justify-content:center}.plan .from{margin-top:26px;font-weight:700;color:var(--muted)}.plan .from+.price{margin-top:4px}</style>
+<style>.plan .from{margin-top:26px;font-weight:700;color:var(--muted)}.plan.adv .from{color:#cfe3f2}.plan .from+.price{margin-top:4px}</style>
 </head>
 <body>
 
@@ -121,7 +121,7 @@ section{padding:clamp(90px,11vw,150px) 0}
 .plan.adv{background:var(--lake);color:#fff;border-radius:36px 36px 36px 120px}
 .plan h3{font-size:30px}
 .plan .for{color:var(--muted);margin-top:6px;font-size:16px}
-.plan.adv .for{color:#cfe3f2}
+.plan.adv .for,.plan.adv .from{color:#cfe3f2}
 .plan .price{font-size:clamp(56px,6vw,76px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:30px 0 6px}
 .plan .price small{font-size:18px;font-weight:600;letter-spacing:0;margin-left:6px}
 .plan .then{font-weight:700;font-size:18px}
@@ -142,8 +142,9 @@ section{padding:clamp(90px,11vw,150px) 0}
  <div class="head"><h2>Simple pricing. No contracts.</h2><p>Pay once to launch, then a small monthly fee for hosting and updates. Cancel anytime.</p></div>
  <div class="plans">
   <div class="plan std"><h3>Your website</h3><p class="for">A homepage that makes you easy to find and easy to call.</p><p class="from">Starts at</p><p class="price">$499<small>to launch</small></p><p class="then">+ $39 a month</p><ul><li>Your custom homepage</li><li>Hosting and your web address</li><li>Small updates anytime</li><li>Google Business Profile tune-up</li><li>Your real photos added</li></ul><a class="btn" href="start/">Get my free preview</a></div>
+  <div class="plan adv"><h3>Advanced</h3><p class="for">For booking, payments and calendars.</p><p class="from">Starts at</p><p class="price">$1,299<small>to launch</small></p><p class="then">+ $59 a month, plus third-party fees</p><ul><li>Everything in the standard website</li><li>Online booking tied to your calendar</li><li>Online payments or ordering</li><li>Setup and walkthrough with you</li></ul><a class="btn" href="start/">Get my free preview</a></div>
  </div>
- <p class="pnote">Need online booking or payments? We can add them, and you&rsquo;ll see the full price before we start.</p>
+ <p class="pnote">Third-party fees are what outside services charge for payments or booking. You&rsquo;ll see the full price before we start.</p>
 </div></section>
 
 <style>
