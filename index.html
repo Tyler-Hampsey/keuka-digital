@@ -43,6 +43,7 @@ section{padding:clamp(90px,11vw,150px) 0}
 <link rel="stylesheet" href="hero.css">
 <style>.plan .from{margin-top:26px;font-weight:700;color:var(--muted)}.plan.adv .from{color:#eef5fb}.plan .from+.price{margin-top:4px}</style>
 <style id="a11y-skip">.skip-link{position:absolute;left:12px;top:-60px;z-index:9999;background:#111;color:#fff;padding:10px 16px;border-radius:6px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{top:12px;outline:3px solid #fff;outline-offset:2px}main:focus{outline:none}</style>
+<link rel="stylesheet" href="/stepform.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -207,13 +208,44 @@ form .btn{background:var(--dock);color:var(--deep);justify-self:start;margin-top
 </style>
 <section class="contact" id="contact"><div class="wrap"><div class="cbox">
  <div class="say"><h2>Want to see yours?</h2><p>Tell us your business and town. We'll build your homepage and send you the link, usually within a few days.</p></div>
- <form name="preview-request" method="POST" data-netlify="true" netlify-honeypot="company-website" action="/thanks/">
+ <form class="sf" name="preview-request" method="POST" data-netlify="true" netlify-honeypot="company-website" action="/thanks/">
   <input type="hidden" name="form-name" value="preview-request">
-  <p class="hp"><label>Leave this empty <input name="company-website"></label></p>
-  <div class="pair"><label>Your name<input name="name" autocomplete="name" required></label><label>Business name<input name="business" id="fbiz" required></label></div>
-  <div class="pair"><label>Town<input name="town" id="ftown" required></label><label>Phone or email<input name="contact" autocomplete="email" required></label></div>
-  <label>Anything we should know? (optional)<textarea name="message" placeholder="Your Facebook page, what you sell, what you'd want on the site"></textarea></label>
-  <button class="btn" type="submit">Request my free preview</button>
+  <p class="hp"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+  <div class="sf-progress" role="status" hidden><span class="sf-count">Question 1 of 4</span><span class="sf-bar" aria-hidden="true"><i></i></span></div>
+  <fieldset class="sf-step">
+   <legend>What kind of business is it?</legend>
+   <div class="sf-opts">
+    <label class="sf-opt"><input type="radio" name="type" value="Salon or barber"><span>Salon or barber</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Auto or repair shop"><span>Auto or repair shop</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Restaurant, caf&eacute; or bar"><span>Restaurant, caf&eacute; or bar</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Trades or home services"><span>Trades or home services</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Something else"><span>Something else</span></label>
+   </div>
+  </fieldset>
+  <fieldset class="sf-step">
+   <legend>What should the website do most?</legend>
+   <div class="sf-opts">
+    <label class="sf-opt"><input type="radio" name="goal" value="Bring in more calls"><span>Bring in more calls</span></label>
+    <label class="sf-opt"><input type="radio" name="goal" value="Show up on Google"><span>Show up on Google</span></label>
+    <label class="sf-opt"><input type="radio" name="goal" value="Look more professional"><span>Look more professional</span></label>
+    <label class="sf-opt"><input type="radio" name="goal" value="Take bookings or orders"><span>Take bookings or orders</span></label>
+   </div>
+  </fieldset>
+  <fieldset class="sf-step">
+   <legend>What&rsquo;s the business called?</legend>
+   <div class="pair"><label>Business name<input name="business" id="fbiz" autocomplete="organization" required></label><label>Town<input name="town" id="ftown" required></label></div>
+  </fieldset>
+  <fieldset class="sf-step">
+   <legend>Where should I send your preview?</legend>
+   <div class="pair"><label>Your name<input name="name" autocomplete="name" required></label><label>Phone or email<input name="contact" autocomplete="email" required></label></div>
+   <label>Anything I should know? (optional)<textarea name="message" placeholder="Your Facebook page, what you sell, what you&rsquo;d want on the site"></textarea></label>
+  </fieldset>
+  <div class="sf-review" hidden>
+   <h3 tabindex="-1">Request ready.</h3>
+   <dl class="sf-sum"></dl>
+   <p>I&rsquo;ll build your homepage and send you the link, usually within a few days. Free, and no obligation.</p>
+  </div>
+  <div class="sf-nav"><button class="sf-back" type="button" hidden>Back</button><button class="btn" type="submit">Request my free preview</button></div>
  </form>
 </div></div></section>
 
@@ -235,5 +267,6 @@ footer .base{flex-basis:100%;display:flex;justify-content:space-between;gap:16px
 </div></footer>
 
 <script src="digitize.js"></script>
+<script src="/stepform.js"></script>
 </body>
 </html>

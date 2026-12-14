@@ -316,7 +316,7 @@ form label { display: grid; gap: 8px; font-weight: 700; font-size: 15px; }
 
 form input, form textarea { font-style: inherit; font-variant: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-weight: 500; font-size: 17px; padding: 14px 18px; border: 2px solid transparent; border-radius: 16px; background: rgb(255, 255, 255); color: var(--deep); width: 100%; transition: border-color 200ms; }
 
-form input:focus, form textarea:focus { outline: none; border-color: var(--dock); }
+form input:focus, form textarea:focus { outline: 3px solid var(--dock); outline-offset: 2px; border-color: var(--dock); }
 
 form textarea { min-height: 110px; resize: vertical; }
 
@@ -355,6 +355,7 @@ body{background:var(--mist);min-height:100vh}
 .msg{margin-top:16px}.msg a{font-weight:700}
 @media(max-width:640px){.opts{grid-template-columns:1fr}}
 </style><style id="a11y-skip">.skip-link{position:absolute;left:12px;top:-60px;z-index:9999;background:#111;color:#fff;padding:10px 16px;border-radius:6px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{top:12px;outline:3px solid #fff;outline-offset:2px}main:focus{outline:none}</style>
+<link rel="stylesheet" href="/stepform.css">
 </head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <main id="main" tabindex="-1" class="sw">
@@ -364,13 +365,44 @@ body{background:var(--mist);min-height:100vh}
  <button class="opt" type="button" aria-expanded="false" aria-controls="p-new"><b>Make me a quick one</b><span>Tell us your business and town. We build a free homepage and send you the link.</span></button>
  <button class="opt" type="button" aria-expanded="false" aria-controls="p-card"><b>I got a card in the mail</b><span>Your site is already built. Find it by your business name.</span></button>
 </div>
-<section class="panel" id="p-new" hidden><h2>Your free preview</h2><form action="/thanks/" method="POST" name="preview-request" data-netlify="true" netlify-honeypot="company-website"><input type="hidden" name="form-name" value="preview-request">
-  
-  <p class="hp"><label>Leave this empty <input name="company-website"></label></p>
-  <div class="pair"><label>Your name<input name="name" autocomplete="name" required=""></label><label>Business name<input name="business" id="fbiz" required=""></label></div>
-  <div class="pair"><label>Town<input name="town" id="ftown" required=""></label><label>Phone or email<input name="contact" autocomplete="email" required=""></label></div>
-  <label>Anything we should know? (optional)<textarea name="message" placeholder="Your Facebook page, what you sell, what you'd want on the site"></textarea></label>
-  <button class="btn" type="submit">Request my free preview</button>
+<section class="panel" id="p-new" hidden><h2>Your free preview</h2><form class="sf" name="preview-request" method="POST" data-netlify="true" netlify-honeypot="company-website" action="/thanks/">
+  <input type="hidden" name="form-name" value="preview-request">
+  <p class="hp"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+  <div class="sf-progress" role="status" hidden><span class="sf-count">Question 1 of 4</span><span class="sf-bar" aria-hidden="true"><i></i></span></div>
+  <fieldset class="sf-step">
+   <legend>What kind of business is it?</legend>
+   <div class="sf-opts">
+    <label class="sf-opt"><input type="radio" name="type" value="Salon or barber"><span>Salon or barber</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Auto or repair shop"><span>Auto or repair shop</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Restaurant, caf&eacute; or bar"><span>Restaurant, caf&eacute; or bar</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Trades or home services"><span>Trades or home services</span></label>
+    <label class="sf-opt"><input type="radio" name="type" value="Something else"><span>Something else</span></label>
+   </div>
+  </fieldset>
+  <fieldset class="sf-step">
+   <legend>What should the website do most?</legend>
+   <div class="sf-opts">
+    <label class="sf-opt"><input type="radio" name="goal" value="Bring in more calls"><span>Bring in more calls</span></label>
+    <label class="sf-opt"><input type="radio" name="goal" value="Show up on Google"><span>Show up on Google</span></label>
+    <label class="sf-opt"><input type="radio" name="goal" value="Look more professional"><span>Look more professional</span></label>
+    <label class="sf-opt"><input type="radio" name="goal" value="Take bookings or orders"><span>Take bookings or orders</span></label>
+   </div>
+  </fieldset>
+  <fieldset class="sf-step">
+   <legend>What&rsquo;s the business called?</legend>
+   <div class="pair"><label>Business name<input name="business" id="fbiz" autocomplete="organization" required></label><label>Town<input name="town" id="ftown" required></label></div>
+  </fieldset>
+  <fieldset class="sf-step">
+   <legend>Where should I send your preview?</legend>
+   <div class="pair"><label>Your name<input name="name" autocomplete="name" required></label><label>Phone or email<input name="contact" autocomplete="email" required></label></div>
+   <label>Anything I should know? (optional)<textarea name="message" placeholder="Your Facebook page, what you sell, what you&rsquo;d want on the site"></textarea></label>
+  </fieldset>
+  <div class="sf-review" hidden>
+   <h3 tabindex="-1">Request ready.</h3>
+   <dl class="sf-sum"></dl>
+   <p>I&rsquo;ll build your homepage and send you the link, usually within a few days. Free, and no obligation.</p>
+  </div>
+  <div class="sf-nav"><button class="sf-back" type="button" hidden>Back</button><button class="btn" type="submit">Request my free preview</button></div>
  </form></section>
 <section class="panel" id="p-card" hidden><h2>Find your site</h2>
  <form id="find"><label>Business name, as written on your card<input id="q" required autocomplete="organization"></label><button class="btn" type="submit">Take me to my site</button></form>
@@ -394,4 +426,5 @@ document.getElementById('find').addEventListener('submit',async e=>{e.preventDef
  m.innerHTML='We couldn’t find that name. Check the spelling on your card, or <a href="../#contact">send us a note</a> and we’ll send you the link.';
 });
 if(location.hash==='#card')open_(opts[1]);
-</script></body></html>
+</script><script src="/stepform.js"></script>
+</body></html>

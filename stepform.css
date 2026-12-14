@@ -1,0 +1,32 @@
+/* One-question-at-a-time request form (used on / and /start/).
+   Without JavaScript every question shows at once and it works as a normal form. */
+.sf fieldset{border:0;margin:0;padding:0;min-width:0;display:grid;gap:16px}
+.sf legend{padding:0;margin-bottom:14px;color:#fff;font-weight:800;font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.02em}
+.sf-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.sf label.sf-opt{position:relative;display:block;font-size:17px}
+.sf .sf-opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+.sf-opt span{display:block;padding:16px 18px;border-radius:16px;background:rgba(0,0,0,.2);box-shadow:inset 0 0 0 2px rgba(255,255,255,.45);color:#fff;font-weight:700;transition:background-color 150ms ease,color 150ms ease}
+@media (hover:hover) and (pointer:fine){.sf-opt:hover span{background:rgba(0,0,0,.32)}}
+.sf .sf-opt input:checked+span{background:var(--dock);color:var(--deep);box-shadow:none}
+.sf .sf-opt input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.sf-progress{display:flex;align-items:center;gap:14px;margin:0 0 6px;color:#eef5fb;font-size:14px;font-weight:700}
+.sf-bar{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.25);overflow:hidden}
+.sf-bar i{display:block;height:100%;width:0;background:var(--dock);border-radius:6px;transition:width 300ms cubic-bezier(.23,1,.32,1)}
+.sf-nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.sf .sf-nav .btn{margin-top:0}
+.sf-back{font:inherit;font-size:16px;font-weight:700;color:#fff;background:none;border:0;padding:12px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.sf-back:focus-visible{outline:3px solid var(--dock);outline-offset:3px}
+.sf-review{display:grid;gap:14px}
+.sf-review h3{display:flex;align-items:center;gap:12px;color:#fff;font-size:clamp(24px,3vw,32px)}
+.sf-review h3:focus{outline:none}
+.sf-review h3:before{content:"";width:14px;height:14px;border-radius:50%;background:var(--dock);flex:none}
+.sf-sum{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:0;padding:18px 20px;border-radius:16px;background:rgba(0,0,0,.2);font-size:16px}
+.sf-sum dt{color:#eef5fb;font-weight:700}
+.sf-sum dd{margin:0;color:#fff;overflow-wrap:anywhere}
+.sf-review p{color:#eef5fb;font-size:16px}
+/* step mode */
+.sf.sf-on .sf-step,.sf.sf-on .sf-review{display:none}
+.sf.sf-on .sf-step.cur,.sf.sf-on .sf-review.cur{display:grid;animation:sf-in 260ms cubic-bezier(.23,1,.32,1)}
+@keyframes sf-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.sf.sf-on .cur{animation:none}.sf-bar i{transition:none}}
+@media (max-width:860px){.sf-opts{grid-template-columns:1fr}}
