@@ -16,7 +16,7 @@ export default async (request, context) => {
   }
 
   const match = url.pathname.match(/^\/([a-z0-9-]+)\/(index\.html)?$/);
-  if (!match || match[1] === "start" || match[1] === "thanks" || match[1] === "privacy") return;
+  if (!match || match[1] === "start" || match[1] === "thanks" || match[1] === "privacy" || match[1] === "accessibility") return;
 
   const agent = request.headers.get("user-agent") || "";
   if (!agent || BOTS.test(agent) || context.cookies.get("kd_me")) return;

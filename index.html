@@ -41,9 +41,11 @@ section{padding:clamp(90px,11vw,150px) 0}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Keuka Digital","url":"https://keukadigital.com/","image":"https://keukadigital.com/img/hero.jpg","address":{"@type":"PostalAddress","addressLocality":"Penn Yan","addressRegion":"NY","addressCountry":"US"},"areaServed":"Finger Lakes, New York","priceRange":"$499+"}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/newsreader@5/400.css">
 <link rel="stylesheet" href="hero.css">
-<style>.plan .from{margin-top:26px;font-weight:700;color:var(--muted)}.plan.adv .from{color:#cfe3f2}.plan .from+.price{margin-top:4px}</style>
+<style>.plan .from{margin-top:26px;font-weight:700;color:var(--muted)}.plan.adv .from{color:#eef5fb}.plan .from+.price{margin-top:4px}</style>
+<style id="a11y-skip">.skip-link{position:absolute;left:12px;top:-60px;z-index:9999;background:#111;color:#fff;padding:10px 16px;border-radius:6px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{top:12px;outline:3px solid #fff;outline-offset:2px}main:focus{outline:none}</style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="kh">
  <div class="kh-photo" role="img" aria-label="Morning light over Keuka Lake"></div>
@@ -59,6 +61,7 @@ section{padding:clamp(90px,11vw,150px) 0}
  </div>
  <p class="kh-credit">Photo: &ldquo;Morning light over Keuka Lake&rdquo; by See1,Do1,Teach1, CC BY 2.0</p>
 </header>
+<main id="main" tabindex="-1">
 
 <style>
 .how .head{text-align:center;max-width:640px;margin:0 auto}
@@ -121,7 +124,7 @@ section{padding:clamp(90px,11vw,150px) 0}
 .plan.adv{background:var(--lake);color:#fff;border-radius:36px 36px 36px 120px}
 .plan h3{font-size:30px}
 .plan .for{color:var(--muted);margin-top:6px;font-size:16px}
-.plan.adv .for,.plan.adv .from{color:#cfe3f2}
+.plan.adv .for,.plan.adv .from{color:#eef5fb}
 .plan .price{font-size:clamp(56px,6vw,76px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:30px 0 6px}
 .plan .price small{font-size:18px;font-weight:600;letter-spacing:0;margin-left:6px}
 .plan .then{font-weight:700;font-size:18px}
@@ -190,11 +193,11 @@ details p{color:var(--muted);padding:0 50px 26px 0;max-width:680px}
 .contact{background:var(--mist);padding-top:0}
 .cbox{background:var(--lake);color:#fff;border-radius:clamp(36px,5vw,64px);padding:clamp(36px,5vw,72px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,5vw,70px);align-items:start}
 .cbox h2{color:#fff}
-.cbox .say p{color:#d6e7f4;margin-top:16px;max-width:400px}
+.cbox .say p{color:#eef5fb;margin-top:16px;max-width:400px}
 form{display:grid;gap:16px}
 form label{display:grid;gap:8px;font-weight:700;font-size:15px}
 form input,form textarea{font:inherit;font-weight:500;font-size:17px;padding:14px 18px;border:2px solid transparent;border-radius:16px;background:#fff;color:var(--deep);width:100%;transition:border-color 200ms ease}
-form input:focus,form textarea:focus{outline:none;border-color:var(--dock)}
+form input:focus,form textarea:focus{outline:3px solid var(--dock);outline-offset:2px;border-color:var(--dock)}
 form textarea{min-height:110px;resize:vertical}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 form .btn{background:var(--dock);color:var(--deep);justify-self:start;margin-top:6px}
@@ -224,10 +227,11 @@ footer .wrap{align-items:flex-start}
 footer p a{text-underline-offset:3px}
 footer .base{flex-basis:100%;display:flex;justify-content:space-between;gap:16px;border-top:2px solid var(--line);padding-top:16px;margin-top:8px}
 </style>
+</main>
 <footer><div class="wrap">
  <div><a class="brand" href="#"><svg class="lake" viewBox="0 0 30 38" aria-hidden="true"><path d="M6.8 35.8 L6.8 36.6 L7.5 37.0 L9.9 34.9 L11.8 31.4 L12.8 27.8 L14.5 25.5 L14.6 24.9 L16.6 24.5 L18.6 22.2 L18.7 21.6 L18.4 20.8 L19.1 20.4 L19.2 17.8 L19.7 15.7 L19.6 15.0 L19.9 14.8 L19.9 14.0 L20.1 14.0 L21.3 10.1 L21.1 10.0 L22.1 7.3 L21.9 6.8 L22.1 6.3 L21.9 4.0 L22.2 3.0 L23.2 1.9 L23.2 1.2 L22.0 1.0 L20.6 3.5 L20.2 5.2 L20.7 6.4 L20.3 9.1 L17.7 20.1 L16.8 21.9 L15.5 22.9 L14.8 22.7 L14.8 14.5 L15.7 10.4 L15.0 8.9 L14.3 9.0 L14.0 9.3 L14.1 9.9 L14.3 9.9 L13.5 15.4 L13.7 18.2 L14.0 18.5 L13.7 19.1 L13.2 23.2 L12.7 24.8 L11.1 27.7 L10.8 29.0 L11.0 29.7 L10.6 29.9 L9.2 33.3 L6.8 35.8 Z" fill="#1f6fa6" stroke="#1f6fa6" stroke-width="3.2" stroke-linejoin="round"/></svg>Keuka Digital</a><p>Websites for Finger Lakes small businesses, from Penn Yan, NY</p></div>
  <p><a href="tel:+18286203769">(828) 620-3769</a><br><a href="mailto:tyler@keukadigital.com">tyler@keukadigital.com</a><br>PO Box 1006, Keuka Park, NY 14478</p>
- <p class="base"><span>&copy; 2026 Keuka Digital</span><a href="/privacy/">Privacy</a></p>
+ <p class="base"><span>&copy; 2026 Keuka Digital</span><span><a href="/privacy/">Privacy</a> &middot; <a href="/accessibility/">Accessibility</a></span></p>
 </div></footer>
 
 <script src="digitize.js"></script>

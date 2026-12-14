@@ -64,9 +64,19 @@
   .sticky a { display:block; text-align:center; }
   @media (max-width:720px) { .two { grid-template-columns:1fr; } header .call { display:none; } .sticky { display:block; } }
 </style>
-<style>footer .kf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:20px 56px;text-align:left;line-height:1.8}footer .kf p{margin:0;max-width:none;color:inherit;font:inherit}footer .kf a{color:inherit;text-decoration:underline;text-underline-offset:3px}footer .kf .kf-base{flex-basis:100%;padding-top:14px;border-top:1px solid rgba(128,128,128,.28)}</style><style>.pricing .lead{color:#cfd4da;margin:-14px 0 22px}.pricing .tbd{display:inline-block;font-family:Oswald,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(40px,7vw,64px);line-height:1;color:var(--yellow);border:2px dashed var(--yellow);border-radius:4px;padding:12px 30px}</style></head>
+<style>footer .kf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:20px 56px;text-align:left;line-height:1.8}footer .kf p{margin:0;max-width:none;color:inherit;font:inherit}footer .kf a{color:inherit;text-decoration:underline;text-underline-offset:3px}footer .kf .kf-base{flex-basis:100%;padding-top:14px;border-top:1px solid rgba(128,128,128,.28)}</style><style>.pricing .lead{color:#cfd4da;margin:-14px 0 22px}.pricing .tbd{display:inline-block;font-family:Oswald,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(40px,7vw,64px);line-height:1;color:var(--yellow);border:2px dashed var(--yellow);border-radius:4px;padding:12px 30px}</style>
+<style id="a11y-contrast">
+.card:nth-child(1) > .n{color:#946f00!important}
+.card:nth-child(2) > .n{color:#946f00!important}
+.card:nth-child(3) > .n{color:#946f00!important}
+.card:nth-child(4) > .n{color:#946f00!important}
+</style>
+<style id="a11y-skip">.skip-link{position:absolute;left:12px;top:-60px;z-index:9999;background:#111;color:#fff;padding:10px 16px;border-radius:6px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{top:12px;outline:3px solid #fff;outline-offset:2px}main:focus{outline:none}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:0s!important;scroll-behavior:auto!important}}</style>
+</head>
 <body>
-<div class="concept"><b>Concept preview.</b> This is not the official website of Jerry's Automotive. It was built by Keuka Digital to show what your site could look like. Hours and contact details come from public listings; the services shown are examples, and the photos are stock images.</div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept" role="region" aria-label="About this preview"><b>Concept preview.</b> This is not the official website of Jerry's Automotive. It was built by Keuka Digital to show what your site could look like. Hours and contact details come from public listings; the services shown are examples, and the photos are stock images.</div>
+<main id="main" tabindex="-1">
 
 <div class="wrap"><header>
   <div class="logo">Jerry's <span>Automotive</span></div>
@@ -122,7 +132,8 @@
   </div>
 </div></section>
 
-<footer><div class="wrap kf"><p><strong>Jerry&#x27;s Automotive</strong><br>860 NY-414<br>Waterloo, NY 13165<br><a href="tel:+13155398200">(315) 539-8200</a><br><a href="https://www.google.com/maps/search/?api=1&query=860+NY-414+Waterloo+NY+13165">Get directions</a></p><p><strong>Hours</strong><br>Mon–Fri: 9 AM – 5 PM<br>Sat–Sun: Closed</p><p class="kf-base">© 2026 Jerry&#x27;s Automotive · Concept site by <a href="https://keukadigital.com/">Keuka Digital</a></p></div></footer>
-<div class="sticky"><a class="btn primary" href="tel:+13155398200">Call (315) 539-8200</a></div>
+</main>
+<footer><div class="wrap kf"><p><strong>Jerry&#x27;s Automotive</strong><br>860 NY-414<br>Waterloo, NY 13165<br><a href="tel:+13155398200">(315) 539-8200</a><br><a href="https://www.google.com/maps/search/?api=1&query=860+NY-414+Waterloo+NY+13165">Get directions</a></p><p><strong>Hours</strong><br>Mon–Fri: 9 AM – 5 PM<br>Sat–Sun: Closed</p><p class="kf-base">© 2026 Jerry&#x27;s Automotive · Concept site by <a href="https://keukadigital.com/">Keuka Digital</a> · <a href="https://keukadigital.com/accessibility/">Accessibility</a></p></div></footer>
+<div class="sticky" role="region" aria-label="Call"><a class="btn primary" href="tel:+13155398200">Call (315) 539-8200</a></div>
 </body>
 </html>
